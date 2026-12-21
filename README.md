@@ -17,12 +17,6 @@ A terminal-based oscilloscope simulator written in **C++** that models capacitor
 
 ## 🧮 Mathematical Model
 
-The simulator models the RC circuit using the following differential equation:
-
-\[
-\frac{dV_C}{dt} = \frac{V_{in}-V_C}{RC}
-\]
-
 Numerical calculations are performed using the **Forward Euler Method**.
 
 ## 🛠️ Technologies
